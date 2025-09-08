@@ -6,6 +6,6 @@
   - [[Sprint 1 - Retro]]
 
 ---
-[[All Sprints|Sprints - All]]
-[[Practices | Practices - How we work]]
-[[Templates|Templates - README]]
+- [[All Sprints|Sprints - All]]
+- [[Practices | Practices - How we work]]
+- [[Templates|Templates - README]]
