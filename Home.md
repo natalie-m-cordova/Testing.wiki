@@ -16,7 +16,7 @@ Closed: 2025-09-08
 ### Quick Links
 - [[All Sprints|Sprints/All]]
 - [[Practices - How we work|Practices/How-we-work]]
-- [[Templates|Templates/README]]
+- [[Templates|Templates/Readme]]
 ---
 ## What this is
 - Public record of what we planned, shipped, and learned.
