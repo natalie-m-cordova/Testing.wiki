@@ -1,11 +1,11 @@
 [[Home]]
 
 ## Sprints
-- undefined
-  - [[undefined Review|Sprints/undefined/Review]]
-  - [[undefined Retro|Sprints/undefined/Retro]]
+- Sprint 1
+  - [[Sprint 1 - Review]]
+  - [[Sprint 1 - Retro]]
 
 ---
-[[All Sprints|Sprints/All]]
-[[Practices - How we work|Practices/How-we-work]]
-[[Templates|Templates/README]]
+[[All Sprints|Sprints - All]]
+[[Practices - How we work]]
+[[Templates|Templates - README]]
