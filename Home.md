@@ -14,7 +14,7 @@ Closed: 2025-09-08
 
 ---
 ### Quick Links
-- [[AllSprints|Sprints/All]]
+- [[All Sprints|Sprints/All.md]]
 - [[Practices - How we work|Practices/How-we-work]]
 - [[Templates|Templates/README]]
 ---
