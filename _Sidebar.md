@@ -7,5 +7,5 @@
 
 ---
 - [[All Sprints|Sprints - All]]
-- [[Practices | Practices - How we work]]
+- [[Practices - How we work]]
 - [[Templates|Templates - README]]

@@ -1,9 +1,9 @@
 # Sprint 1 Review
 
-**Milestone:** [Sprint 1 – Auto-Assign + Docs Foundations](https://github.com/natalie-m-cordova/Testing/milestone/1)
-**State:** closed
-**Due:** 2025-09-19  |  **Closed:** 2025-09-08
-**Issues:** 12 total — 12 closed / 0 open
+- **Milestone:** [Sprint 1 – Auto-Assign + Docs Foundations](https://github.com/natalie-m-cordova/Testing/milestone/1)
+- **State:** closed
+- **Due:** 2025-09-19  |  **Closed:** 2025-09-08
+- **Issues:** 12 total — 12 closed / 0 open
 
 ---
 ## Outcomes
