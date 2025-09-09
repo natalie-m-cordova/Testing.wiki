@@ -12,5 +12,5 @@
 ## Action items
 - Create documentation on how to update PAT if new permissions are needed
 
-## $(base) Review
+## Sprint 1 Review
 - See [[Sprint 1 - Review]].
