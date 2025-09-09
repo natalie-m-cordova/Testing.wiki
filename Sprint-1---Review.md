@@ -28,8 +28,11 @@ _None_
 
 ---
 ## Review Notes
-- Highlights: _fill in_
-- Demos: _links/screenshots_
+- Highlights: 
+  - Implemented dynamic contributors action (README + CONTRIBUTING).
+  - Fixed sprint badge automation.
+  - Created EPICs for Portfolio site and Skills graph.
+  - Defined workflow for assigning sprint labels → milestones.
 
 ## Retrospective (optional)
 - See [[Sprint 1 - Retro]].
