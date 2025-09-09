@@ -14,7 +14,7 @@
 - Example: Project board automation rules need refinement
 
 ## Action Items
-- [ ] Fix wiki workflow to skip open sprints
+- [x] Fix wiki workflow to skip open sprints
 - [ ] Add sidebar auto-prune to keep last 3 sprints
 - [ ] Review estimation accuracy for issues sized 2
 
