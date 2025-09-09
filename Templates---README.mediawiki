@@ -1,4 +1,4 @@
 # Templates
  
-- [[Sprint Review template|Tempaltes Sprint Review]]
+- [[Sprint Review template|Tempalte Sprint Review]]
 - Sprint Retro template
