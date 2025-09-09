@@ -10,7 +10,7 @@
 - PAT setup slowed iteration field automation
 
 ## Action items
-- Create documentation on how to update PAT if new permissions are needed
+- [ ] Create documentation on how to update PAT if new permissions are needed
 
 ## Sprint 1 Review
 - See [[Sprint 1 - Review]].
