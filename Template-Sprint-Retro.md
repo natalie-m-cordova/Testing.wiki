@@ -20,6 +20,5 @@
 
 ---
 
-## Links
-- [[Sprint <N> – Review]]
-- [Milestone: Sprint <N>](../../milestone/<id>)
+## Sprint <N> Review
+- [Sprint <N> – Review]
