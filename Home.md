@@ -5,7 +5,7 @@ Welcome! This wiki tracks our Agile cadence: sprint reviews, retrospectives, and
 ## Current Sprint
 **Sprint 2**
 - Due: 2025-10-03
-- Milestone: [Sprint 2 - Portfolio Scaffold + Skills Data Pipeline (read-only)](https://github.com/natalie-m-cordova/Testing/milestone/2)
+- Milestone: [Sprint 2 - Portfolio Scaffold + Skills Data Pipeline](https://github.com/natalie-m-cordova/Testing/milestone/2)
 
 ## Latest Sprint
 **Sprint 1**
