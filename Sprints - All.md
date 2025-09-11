@@ -7,6 +7,7 @@ A consolidated index of all sprints. Closed sprints link to Review/Retro. Open s
 | Sprint | State | Due | Closed | Links |
 |---|---|---|---|---|
 | Sprint 1 | Closed | 2025-09-19 | 2025-09-08 | [[Sprint 1 - Review]] · [[Sprint 1 - Retro]] |
+| sprint2 | Closed | — | 2025-09-11 | [[sprint2 - Review]] · [[sprint2 - Retro]] |
 
 ## Open
 

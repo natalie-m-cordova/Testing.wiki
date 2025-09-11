@@ -11,7 +11,7 @@ Welcome! This wiki tracks our Agile cadence: sprint reviews, retrospectives, and
 **Sprint 1**
 - Closed: 2025-09-08
 - [[Sprint 1 - Review]]
- - [[Sprint 1 - Retro]]
+- [[Sprint 1 - Retro]]
 
 ---
 ### Quick Links
